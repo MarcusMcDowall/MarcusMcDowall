@@ -52,11 +52,3 @@ Patronus, a voice-activated personal assistant with a hand-tracked projection wa
 ## Interests
 
 I am interested in mobile application architecture and database integration, and I am learning more about Azure Container Apps and Service Bus.
-
-## GitHub activity
-
-![GitHub statistics](https://github-readme-stats.shion.dev/api?username=MarcusMcDowall&theme=dark&hide_border=false)
-
-![Contribution streak](https://streak-stats.demolab.com/?user=MarcusMcDowall&theme=dark&hide_border=false)
-
-![Most used languages](https://github-readme-stats.shion.dev/api/top-langs/?username=MarcusMcDowall&theme=dark&hide_border=false&layout=compact)
